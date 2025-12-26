@@ -5,3 +5,14 @@
 /.classpath
 .svn/
 .cache/
+
+.metadata/
+Reports/
+Logs/
+temp/
+.project
+.classpath
+.settings/
+
+.idea/
+.vscode/
