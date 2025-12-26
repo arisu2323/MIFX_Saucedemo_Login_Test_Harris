@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC03 - Successful Login with Another Valid Username</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7c4e4dfa-a7e1-4577-9c32-a16cd08ed0b8</testCaseGuid>
+</TestCaseEntity>
